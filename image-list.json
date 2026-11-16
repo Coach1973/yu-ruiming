@@ -1,0 +1,81 @@
+{
+  "page": "余瑞銘 個人品牌網頁",
+  "total": 8,
+  "page_nature": "一位把「開店」變成有公式的學問的流通顧問個人品牌頁，給想創業的人、邀課單位與企業主看，要讓人感到溫暖、可靠、有方法。",
+  "style": "雙色 Risograph 印刷插畫（番茄紅＋墨藍、點綴向日葵黃、奶油色紙底、可見網點顆粒），因為這是店頭海報、傳單與收據的印刷語言——正是他一輩子在教的開店世界。",
+  "palette": "主色：番茄紅 #D9472B（遮陽棚）、墨藍 #1E2B45（西裝與油墨）、向日葵黃 #F4B740（價格標籤）；紙底 #FBF5E9",
+  "items": [
+    {
+      "ID": "IMG-001",
+      "section": "生活事蹟｜資訊人起家",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on warm cream paper, printed in tomato red (#D9472B) and deep navy ink (#1E2B45) with a touch of sunflower yellow (#F4B740), visible halftone grain and slightly misregistered layers. A 1990s Taiwanese small-shop back office: a young consultant in a white shirt and tie, wearing glasses, leaning over a chunky beige desktop computer beside an old cash register and a roll of receipt paper spilling across the desk; shelves of boxed goods behind him, a striped shop awning visible through the window. Warm, optimistic morning light. Flat shapes, confident linework, no text, no letters, no logos.",
+      "note_zh": "資訊人起家：年輕的余瑞銘在收銀機與早期電腦之間，替商店規劃資訊系統。"
+    },
+    {
+      "ID": "IMG-002",
+      "section": "生活事蹟｜民國90年 十大傑出資訊人才",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on warm cream paper in tomato red (#D9472B) and deep navy (#1E2B45) with sunflower yellow (#F4B740) highlights, halftone texture. A Taiwanese man in his forties in a dark navy suit and glasses, smiling, holding a simple trophy on a modest award stage; a spotlight cone in yellow, rows of clapping audience drawn as simple silhouettes, a few paper confetti pieces shaped like small receipt slips. Celebratory, warm, dignified. Flat graphic shapes, no readable text, no logos.",
+      "note_zh": "2001 年獲頒全國十大傑出資訊人才的榮耀時刻（以插畫重現，不做假照片）。"
+    },
+    {
+      "ID": "IMG-003",
+      "section": "生活事蹟｜走進創業現場",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on cream paper in tomato red (#D9472B) and deep navy (#1E2B45) with sunflower yellow (#F4B740) accents and halftone grain. Inside a tiny Taiwanese neighborhood shop: an experienced consultant with glasses and a navy vest stands at the counter beside a young shop owner in an apron; together they look at a notebook with a hand-drawn floor plan and simple bar chart; jars, bread baskets and price tags on the shelves; a striped awning edge at the top of the frame. Encouraging, practical, sunny mood. No readable text, no logos.",
+      "note_zh": "走進創業現場：顧問在小店櫃台前，陪年輕老闆一起算損益、看動線。"
+    },
+    {
+      "ID": "IMG-004",
+      "section": "生活事蹟｜創立中華流通顧問協會",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on cream paper in tomato red (#D9472B) and deep navy (#1E2B45), with sunflower yellow (#F4B740) highlights and halftone texture. A group of about ten Taiwanese consultants of different ages, men and women in business casual, gathered around a long table; on the table a large map of Taiwan with small paper storefront models and pins marking cities, laptops and coffee cups; one senior man with glasses at the head of the table gesturing to the map. Sense of founding something together, energetic and warm. No readable text, no logos.",
+      "note_zh": "2015 年號召流通業顧問成立協會：一群人圍著長桌，把各自的專長拼成一張地圖。"
+    },
+    {
+      "ID": "IMG-005",
+      "section": "生活事蹟｜作詞人的另一面",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style still-life illustration on cream paper in tomato red (#D9472B) and deep navy (#1E2B45) with sunflower yellow (#F4B740) accents, halftone grain. A wooden desk at dusk: a handwritten lyric sheet with abstract scribble lines (no readable characters), a fountain pen, a pair of headphones, a laptop showing a colorful sound waveform, a cup of tea with steam, and a window showing a small-town street with a striped shop awning. Nostalgic yet hopeful mood. No readable text, no logos.",
+      "note_zh": "作詞人的另一面：2014–2017 年寫下的歌詞，近年用 AI 譜成歌曲。"
+    },
+    {
+      "ID": "IMG-006",
+      "section": "公益足跡｜開場主視覺",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on cream paper in tomato red (#D9472B) and deep navy (#1E2B45) with sunflower yellow (#F4B740) sunlight, halftone texture. A bright community hall in a small Taiwanese town near the sea: a senior consultant with glasses at a whiteboard drawing a simple storefront diagram, a diverse group of young and middle-aged attendees seated with notebooks, several raising hands eagerly; open windows with a striped awning outside and a glimpse of an island coastline. Generous, sunny, uplifting. No readable text, no logos.",
+      "note_zh": "公益講座開場圖：把開店的方法送到小鎮與離島，學員踴躍舉手發問。"
+    },
+    {
+      "ID": "IMG-007",
+      "section": "公益足跡｜公益模式卡：一對一免費諮詢",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on cream paper in tomato red (#D9472B) and deep navy (#1E2B45) with sunflower yellow (#F4B740) accents and halftone grain. A small round table by a window: a senior consultant with glasses listening attentively to a young woman entrepreneur who shows him product packaging samples and a phone with a social media page; a sand-timer suggesting a 45-minute session; warm afternoon light. Respectful, caring mood. No readable text, no logos.",
+      "note_zh": "公益模式：一對一免費諮詢，面對面拆解品牌定位與經營卡關。"
+    },
+    {
+      "ID": "IMG-008",
+      "section": "公益足跡｜公益模式卡：在地品牌與小農",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt_en": "A two-color risograph-style editorial illustration on cream paper in tomato red (#D9472B) and deep navy (#1E2B45) with sunflower yellow (#F4B740) honey tones, halftone grain. A countryside market stall in Taiwan: a farmer couple and a senior consultant with glasses arranging jars of honey, dried fruit and handmade snacks with new simple labels on a wooden table; beehives and green hills in the background; a striped canopy overhead. Proud, sunny, community feel. No readable text, no logos.",
+      "note_zh": "公益模式：陪小農與在地職人把好產品做成品牌（台灣臻好物、品牌大賞）。"
+    }
+  ]
+}
